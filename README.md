@@ -8,7 +8,7 @@ Before the MMA, I was an Operations Analyst at Accelleron in Montreal. I provide
 
 | Project | What it does | Tools |
 |---|---|---|
-| [Ship fuel consumption](https://github.com/MiaMakarov/ship-fuel-consumption-) | Predicts yearly fuel consumption for about 13,000 real ships using 2024 EU MRV data. Extends a class assignment that used simulated voyage data | Python, scikit-learn (random forest, gradient boosting) |
+| [Ship fuel consumption](https://github.com/MiaMakarov/ship-fuel-consumption) | Predicts yearly fuel consumption for about 13,000 real ships using 2024 EU MRV data. Extends a class assignment that used simulated voyage data | Python, scikit-learn (random forest, gradient boosting) |
 | [Ship type classification](https://github.com/MiaMakarov/ship-type-classification) | Classifies ship photos into five types as a backup when AIS is unavailable | Python, PyTorch (CNN, ResNet-18) |
 
 ## Skills
